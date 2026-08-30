@@ -1,0 +1,10 @@
+{
+  "name": "notShipReview-Editor",
+  "references": [
+    "notShipReview"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": []
+}
