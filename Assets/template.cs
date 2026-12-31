@@ -290,7 +290,7 @@ void Awake()
             creatorsTexture[creators[1]];
        screenText = names[creators[0]] + "\n" + names[creators[1]];
        currentNames.text = screenText;
-       Debug.Log(floatToString(answer));
+       Debug.LogFormat("[Not Ship Review #{0}] The answer is: {1}", ModuleId, floatToString(answer));
        expectedAnswer = floatToString(answer);
        
     }
